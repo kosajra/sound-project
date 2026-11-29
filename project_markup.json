@@ -1,0 +1,46 @@
+{
+  "project": "Умный микрофон: диагностика электропривода",
+  "fs_hz": 8000,
+  "duration_sec": 15.0,
+  "frame_ms": 100,
+  "hop_ms": 50,
+  "noise_floor_power": 0.0010862721144585324,
+  "snr_threshold_db": 6.0,
+  "segments": [
+    {
+      "label": "pause",
+      "start_sec": 0.0,
+      "end_sec": 2.0,
+      "mean_snr_db": 0.05,
+      "peak_freq_hz": 50.0
+    },
+    {
+      "label": "active",
+      "start_sec": 1.95,
+      "end_sec": 6.55,
+      "mean_snr_db": 28.69,
+      "peak_freq_hz": 1000.0
+    },
+    {
+      "label": "pause",
+      "start_sec": 6.5,
+      "end_sec": 8.5,
+      "mean_snr_db": 0.05,
+      "peak_freq_hz": 50.0
+    },
+    {
+      "label": "active",
+      "start_sec": 8.45,
+      "end_sec": 13.05,
+      "mean_snr_db": 25.79,
+      "peak_freq_hz": 330.7
+    },
+    {
+      "label": "pause",
+      "start_sec": 13.0,
+      "end_sec": 15.0,
+      "mean_snr_db": 0.08,
+      "peak_freq_hz": 50.0
+    }
+  ]
+}
